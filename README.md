@@ -1,5 +1,7 @@
 # Flying Hippo Engineering · Deterministic RegTech, MCP Security & Zero-Upload Utilities
 
+> **Dec 31 Year-End Zero-Upload Utilities**: [US 1099-NEC Tax Estimator](https://tryouraitools.com/tools/us-1099-nec-tax-estimator/?utm_source=github&utm_medium=readme&utm_campaign=exp1) ([Pro $19](https://www.creem.io/product/prod_6DQhSM2BKHFSp43vjitQbv)) | [Shopify EU VAT PDF Invoice Generator](https://tryouraitools.com/tools/shopify-vat-pdf-invoice-generator/?utm_source=github&utm_medium=readme&utm_campaign=exp1) ([Pro $19](https://www.creem.io/product/prod_7FULRVc2MVsnJJje7cmV5r)) | [Indie Game UI Starter Kit ($9, 48 SVG + 48 @2x PNG)](https://www.creem.io/product/prod_1QjaxOO0RjSF7DgWIriTTi) | [W-2/941 Kit ($11.40 `Q1W240`)](https://www.creem.io/product/prod_73UgrlSAeg1Rd72nKu7tyG?discount_code=Q1W240)
+
 Independent open-source engineering studio publishing zero-telemetry **Model Context Protocol (MCP)** servers, **Cloudflare Edge Micro-APIs**, **IDE/Storefront Accessibility Extensions**, and **browser-RAM compliance utilities**.
 
 - 🧰 **Offline Compliance Vaults & 55+ Browser Studios**: [`tryouraitools.com/tools/`](https://tryouraitools.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=github_profile) · [`tryouraitools.com/kit/`](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme&utm_campaign=github_profile) · [`BP1 All-Access Suite ($149)`](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
