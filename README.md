@@ -47,3 +47,10 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **Study #10: Germany § 14 UStG (Jan 1, 2027) DACH XRechnung & OpenPeppol Audit (20 Companies, Sanitized CSV + SVGs)**: [Open Gist](https://gist.github.com/xiaomo945/d9e704db78831a44c48ff64f8286ffb3)
 - **Open Compliance Research Hub (420 Live Sites Audited across Studies #02, #05, #07, #09 & #10)**: [All Open Datasets & Benchmarks](https://tryouraitools.com/research/?utm_source=github&utm_medium=readme&utm_campaign=xiaomo945-profile)
 - **Live B2B SaaS Pricing, Auto-Renewal & /llms.txt Data Feed API (50-Domain Free JSON + 10 Free Calls/Day)**: [2b-saas-pricing-llms-txt-dataset](https://github.com/xiaomo945/b2b-saas-pricing-llms-txt-dataset) · [Quickstart & Sample JSON Gist](https://gist.github.com/xiaomo945/2bafedfc291aba539d42309329b2652d)
+
+## Featured Zero-Upload Browser Utilities (TryOurAITools)
+- [IRS B-Notice TIN Matching & 24% Backup Withholding Guide](https://tryouraitools.com/guides/vendor-1099/irs-b-notice-tin-matching-24-percent-backup-withholding-w9/)
+- [OSHA 300/300A ITA CSV Scrubber](https://tryouraitools.com/tools/osha-300-ita-scrubber/)
+- [WH-347 Certified Payroll Builder](https://tryouraitools.com/tools/wh347-certified-payroll/)
+- [Bates Exhibit Binder (Local PDF)](https://tryouraitools.com/tools/bates-exhibit-binder/)
+- [ZoomCast Browser Studio](https://tryouraitools.com/tools/zoomcast-studio/)
