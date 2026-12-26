@@ -66,3 +66,5 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **Q1 2027 Store & Compliance Checklists (Free Public Gists)**: [PCI DSS 4.0.1 Req 6.4.3/11.6.1](https://gist.github.com/xiaomo945/435f10644398751885692958a1fea8b9) · [CA CPPA ADMT](https://gist.github.com/xiaomo945/f64bd9bd87842bf64cf2b159d0de47a0) · [EU/UK DSA App Store Trader (Feb 1)](https://gist.github.com/xiaomo945/de5a39ca9720c44ca9931a70099c24df) · [Full 22-Checklist Index](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
 
 - **2027 Accessibility & EU GPSR Free Checklists**: [EU EAA & US DOJ Title II (DP-26)](https://gist.github.com/xiaomo945/84a8c0285ee3bf96910da820b89d83ea) · [Shopify EU GPSR Art.19 Liquid (DP-27)](https://gist.github.com/xiaomo945/4d36b93f939b57f61308f6e7322a9f2f) · [All 24 Free Checklists](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
+
+- **Study #16 (`n=150` US `Sec-GPC: 1` Live A/B Privacy Audit)**: [View Open Empirical Findings Gist](https://gist.github.com/xiaomo945/76ac47916a4919ea413a18f240f6e94d)
