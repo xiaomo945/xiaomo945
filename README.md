@@ -62,3 +62,5 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 ## 2027 Empirical Benchmark: MCP Schema Token Tax & Cache Invalidation (n=32 npm MCP Servers)
 - **Full Interactive Report (TryOurAITools)**: [https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/](https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/?utm_source=github&utm_medium=readme&utm_campaign=reportB_mcp_tax)
 - **Open Sanitized CSV & SVGs (GitHub Gist)**: [https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71](https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71)
+
+- **Q1 2027 Store & Compliance Checklists (Free Public Gists)**: [PCI DSS 4.0.1 Req 6.4.3/11.6.1](https://gist.github.com/xiaomo945/435f10644398751885692958a1fea8b9) · [CA CPPA ADMT](https://gist.github.com/xiaomo945/f64bd9bd87842bf64cf2b159d0de47a0) · [EU/UK DSA App Store Trader (Feb 1)](https://gist.github.com/xiaomo945/de5a39ca9720c44ca9931a70099c24df) · [Full 22-Checklist Index](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
