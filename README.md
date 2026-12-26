@@ -58,3 +58,7 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - [WH-347 Certified Payroll Builder](https://tryouraitools.com/tools/wh347-certified-payroll/)
 - [Bates Exhibit Binder (Local PDF)](https://tryouraitools.com/tools/bates-exhibit-binder/)
 - [ZoomCast Browser Studio](https://tryouraitools.com/tools/zoomcast-studio/)
+
+## 2027 Empirical Benchmark: MCP Schema Token Tax & Cache Invalidation (n=32 npm MCP Servers)
+- **Full Interactive Report (TryOurAITools)**: [https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/](https://tryouraitools.com/research/mcp-schema-token-tax-benchmark-2027/?utm_source=github&utm_medium=readme&utm_campaign=reportB_mcp_tax)
+- **Open Sanitized CSV & SVGs (GitHub Gist)**: [https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71](https://gist.github.com/xiaomo945/2844672bc7b16f9b1f8c8e3eaef50a71)
