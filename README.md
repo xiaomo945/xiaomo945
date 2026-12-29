@@ -110,3 +110,5 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **2027 B2B AI SaaS Dev Docs, OpenAPI & llms.txt Audit (#35)**: [Full Study](https://useaitools.me/blog/b2b-ai-saas-dev-docs-platform-openapi-llms-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/71932da136d9b39e2a19b0b2db9b9549)
 
 - **2027 Ecommerce Platform & CMP Stack Audit (#36)**: [Full Study](https://tryouraitools.com/research/ecommerce-platform-shopify-sfcc-magento-cmp-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/e46f5c7ef8bd000c3153b9037233e300)
+
+- **2027 B2B AI SaaS Frontend Stack Audit (#39)**: [Full Study](https://useaitools.me/blog/b2b-ai-saas-nextjs-webflow-framer-astro-stack-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/e6ad11a76038d2b37894bb468b66e94d)
