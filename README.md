@@ -112,3 +112,8 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **2027 Ecommerce Platform & CMP Stack Audit (#36)**: [Full Study](https://tryouraitools.com/research/ecommerce-platform-shopify-sfcc-magento-cmp-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/e46f5c7ef8bd000c3153b9037233e300)
 
 - **2027 B2B AI SaaS Frontend Stack Audit (#39)**: [Full Study](https://useaitools.me/blog/b2b-ai-saas-nextjs-webflow-framer-astro-stack-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/e6ad11a76038d2b37894bb468b66e94d)
+
+### 2027 Production Compliance Kits (Standard Published Pricing)
+- **CA/CO ADMT & AI Privacy Audit Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_6KK2fVLjTb5Un9J1yOlbY1)
+- **A2P 10DLC Campaign Registration & Twilio/GHL Remediation Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_4E2wDep9ZjSvIjk3GLAUFG)
+- **2027 IRS IRIS 1099-NEC CSV Filing & Validation Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_19B1Q9Oko256u0wzqRtjk3)
