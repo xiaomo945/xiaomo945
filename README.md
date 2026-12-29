@@ -116,7 +116,6 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 ### 2027 Production Compliance Kits (Standard Published Pricing)
 - **CA/CO ADMT & AI Privacy Audit Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_6KK2fVLjTb5Un9J1yOlbY1)
 - **A2P 10DLC Campaign Registration & Twilio/GHL Remediation Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_4E2wDep9ZjSvIjk3GLAUFG)
-- **2027 IRS IRIS 1099-NEC CSV Filing & Validation Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_19B1Q9Oko256u0wzqRtjk3)
 
 - **2027 Retail & DTC DNSSEC, CAA & IPv6 Audit (#40)**: [Full Study](https://tryouraitools.com/research/retail-dtc-dns-caa-dnssec-ipv6-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/f0ee6f9d9feadf8bd086e9954da2f241)
 
