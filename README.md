@@ -104,3 +104,5 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **Live Study #30 Canonical Report (2027 E-Commerce BNPL, Apple Pay, Klaviyo & ADA Overlay Stack Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/ecommerce-bnpl-accessibility-overlay-stack-audit-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/0483459cf1eb5add30059355c8c5b207)
 
 - **2027 npm AI Agent SDK Supply-Chain Audit (3.51B/mo)**: [Full Study](https://tryouraitools.com/research/npm-ai-agent-sdk-supply-chain-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/9ef277b71ddb06c0542d033e2291d791)
+
+- **2027 B2B AI SaaS PLG vs Demo-Gate Audit (#33)**: [Full Study](https://useaitools.me/blog/b2b-ai-saas-plg-free-trial-vs-demo-gate-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/81a4b4809d552218fb87d859f80ef636)
