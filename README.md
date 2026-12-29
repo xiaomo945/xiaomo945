@@ -106,3 +106,5 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **2027 npm AI Agent SDK Supply-Chain Audit (3.51B/mo)**: [Full Study](https://tryouraitools.com/research/npm-ai-agent-sdk-supply-chain-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/9ef277b71ddb06c0542d033e2291d791)
 
 - **2027 B2B AI SaaS PLG vs Demo-Gate Audit (#33)**: [Full Study](https://useaitools.me/blog/b2b-ai-saas-plg-free-trial-vs-demo-gate-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/81a4b4809d552218fb87d859f80ef636)
+
+- **2027 B2B AI SaaS Dev Docs, OpenAPI & llms.txt Audit (#35)**: [Full Study](https://useaitools.me/blog/b2b-ai-saas-dev-docs-platform-openapi-llms-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/71932da136d9b39e2a19b0b2db9b9549)
