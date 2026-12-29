@@ -119,3 +119,5 @@ Independent open-source engineering studio publishing zero-telemetry **Model Con
 - **2027 IRS IRIS 1099-NEC CSV Filing & Validation Kit ($19)**: [Direct Download](https://www.creem.io/product/prod_19B1Q9Oko256u0wzqRtjk3)
 
 - **2027 Retail & DTC DNSSEC, CAA & IPv6 Audit (#40)**: [Full Study](https://tryouraitools.com/research/retail-dtc-dns-caa-dnssec-ipv6-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/f0ee6f9d9feadf8bd086e9954da2f241)
+
+- **2027 Retail & DTC HTTP Security Headers & Cookie Audit (#42)**: [Full Study](https://tryouraitools.com/research/retail-dtc-http-security-headers-hsts-cookie-audit-2027/) · [Raw Gist](https://gist.github.com/xiaomo945/f47f66d79c50b0e9c394e60d2d71462c)
